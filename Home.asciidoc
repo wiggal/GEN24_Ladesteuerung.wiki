@@ -1,3 +1,5 @@
+!!ENTWURF!!
+
 Zweck und Funktion der Software:
 
 Mit Hilfe einer Strahlungsprognose (http://www.solarprognose.de oder http://forecast.solar/) soll die Batteriekapazität für die ertragreiche Mittagszeit aufgespart werden, um die 70% Kappung bzw. die AC-Grenze des Wechselrichters zu umgehen.
