@@ -1,0 +1,74 @@
+# Installation GEN24_Ladesteuerung auf einem RaspberryPi
+
+## Von folgenden Voraussetzungen wird ausgegangen:  
+* Die Grundinstallation des PI auf der SD-Karte erfolgt auf einem Debian-Linux.  
+* Der Benutzer auf dem RaspberryPi ist der Standarduser „pi“  
+* Die Scripte von https://github.com/wiggal/GEN24_Ladesteuerung werden unter /home/GEN24 abgelegt  
+
+## Installation System:  
+* Raspberry Pi Imager installieren  
+`sudo apt install rpi-imager`  
+* Micro-SD Karte einlegen  
+* Raspberry Pi Imager starten  
+Betriebssystem auswählen → Raps Pi OS (other) → Rasp Pi OS Lite (64-bit)
+SD-Karte wählen  
+* Erweiterte Optionen   
+x	Hostname „raspberrrypi.local“  
+x	SSH aktivieren → Password zur Authentifizierung verwenden  
+x	Wifi einrichten → SSID = <Netzwerk> → Password … → Wifi-Land = DE  
+x	Spracheinstellungen → Zeitzone=Berlin → Tastaturlayout=de  
+Speichern  
+SCHREIBEN → alles löschen → JA  
+* MicroSD in Raspberry einlegen und warten bis er hochgefahren ist  
+
+## Python Installationen  
+```
+sudo apt install python3
+sudo apt install python3-pip
+sudo pip install pyModbusTCP==v0.1.10   # mit Version 0.2.x nicht lauffähig
+sudo pip install pickledb
+sudo pip install pytz
+sudo pip install xmltodict
+sudo pip install NumPy==v1.23.1
+sudo pip install requests
+sudo pip install ping3
+```  
+
+## Skripte GEN24_Ladesteuerung installieren  
+* Verzeichnis /home/GEN24 erzeugen, Scripte downloaden, entpacken und Rechte setzen.  
+```
+cd /home/
+sudo wget https://github.com/wiggal/GEN24_Ladesteuerung/archive/refs/heads/main.zip
+sudo unzip main.zip
+sudo rm main.zip
+sudo mv GEN24_Ladesteuerung-main GEN24
+sudo chown -R pi:pi /home/GEN24
+```
+* Crontabeinträge  
+crontab -e  # Editor wählen und folgende Einträge machen  
+```
+*/5 06-16 * * * /DIR/start_PythonScript.sh SymoGen24Controller2.py schreiben
+33 5,8,10,12,14,19 * * * /DIR/start_PythonScript.sh WeatherDataProvider2.py
+8 5,7,9,11,13,15,17 * * * /DIR/start_PythonScript.sh Solarprognose_WeatherData.py
+1 6,8,11,13,15 * * * /DIR/start_PythonScript.sh Solcast_WeatherData.py
+#Crontab.log jeden Montag abräumen
+0 5 * * 1 mv /DIR/Crontab.log /DIR/Crontab.log_weg
+```
+Editor mit schreiben beenden, folgende Meldung muss erscheinen, damit die Conjobs aktiv sind:
+„crontab: installing new crontab“
+
+
+
+
+Apache und PHP auf RaspberryPi
+
+sudo apt update && sudo apt upgrade
+sudo apt install apache2 php php-sqlite3
+Änderungen unter /etc/apache2/:
+# ApacheUser auf „pi“ und DokumetRoot auf /home/GEN24/html/ ändern
+# in /etc/apache2/apache2.conf /var/www nach /home/GEN24/html/ ändern
+# in /etc/apache2/envvars APACHE_RUN_USER und GROUP auf spo ändern
+# in /etc/apache2/sites-enabled/000-default.conf DocumentRoot /home/GEN24/html/ setzen.
+
+# Apache neu starten
+sudo service apache2 restart
