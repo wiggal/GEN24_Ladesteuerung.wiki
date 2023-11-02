@@ -1,1 +1,1 @@
-.
+Hier sollen Installationsbeschreibungen und andere Informationen zu dem Progrmm entstehen:
