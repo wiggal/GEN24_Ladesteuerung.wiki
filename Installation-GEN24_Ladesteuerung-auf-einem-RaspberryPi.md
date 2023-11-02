@@ -73,7 +73,7 @@ sudo apt install apache2 php php-sqlite3
 ApacheUser auf „pi“ und DokumetRoot auf /home/GEN24/html/ ändern
 
 * /etc/apache2/apache2.conf `<Directory /var/www/>` nach `<Directory /home/GEN24/html/>` ändern.  
-* /etc/apache2/envvars die Variablen `APACHE_RUN_USER` und `GROUP` von `www-data` auf USER `pi` ändern.  
+* /etc/apache2/envvars `export APACHE_RUN_USER=www-data` nach `export APACHE_RUN_USER=pi` ändern.  
 * /etc/apache2/sites-enabled/000-default.conf DocumentRoot von /var/www/html auf /home/GEN24/html/ ändern.  
 
 Apache neu starten  
