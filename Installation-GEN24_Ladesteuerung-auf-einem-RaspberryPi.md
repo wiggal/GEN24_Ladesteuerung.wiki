@@ -23,7 +23,7 @@ SCHREIBEN → alles löschen → JA
 * MicroSD in Raspberry einlegen und warten bis er hochgefahren ist  
 
 ## Python Installationen  
-Die Pakte mit Versionsangabe (z.B. pyModbusTCP==v0.1.10)i sind nur unter der Version lauffähig.
+Die Pakte mit Versionsangabe (z.B. pyModbusTCP==v0.1.10) sind nur unter dieser Version lauffähig.
 ```
 sudo apt install python3
 sudo apt install python3-pip
@@ -38,6 +38,7 @@ sudo pip install ping3
 
 ## Skripte GEN24_Ladesteuerung installieren  
 * Verzeichnis /home/GEN24 erzeugen, Scripte downloaden, entpacken und Rechte setzen.  
+  Die Befehle müssen mit `sudo` ausgeführt erden, da unter `/home/` nur `root` schreibrechte hat.
 ```
 cd /home/
 sudo wget https://github.com/wiggal/GEN24_Ladesteuerung/archive/refs/heads/main.zip
@@ -45,7 +46,7 @@ sudo unzip main.zip
 sudo rm main.zip
 sudo mv GEN24_Ladesteuerung-main GEN24
 sudo chown -R pi:pi /home/GEN24
-chmod +x /home/GEN24/start_PythonScript.sh
+sudo chmod +x /home/GEN24/start_PythonScript.sh
 ```
 * Konfiguration der Ladesteuerung  
 In der `conifig.ini` alle nötigen Parameter anpassen, siehe hierzu auch `conifig.ini.info`  
