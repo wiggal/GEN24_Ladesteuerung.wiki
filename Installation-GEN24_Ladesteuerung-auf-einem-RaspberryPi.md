@@ -38,7 +38,7 @@ sudo pip install ping3
 
 ## Skripte GEN24_Ladesteuerung installieren  
 * Verzeichnis /home/GEN24 erzeugen, Scripte downloaden, entpacken und Rechte setzen.  
-  Die Befehle müssen mit `sudo` ausgeführt erden, da unter `/home/` nur `root` schreibrechte hat.
+  Die Befehle müssen mit `sudo` ausgeführt erden, da unter `/home/` nur `root` Schreibrechte hat.
 ```
 cd /home/
 sudo wget https://github.com/wiggal/GEN24_Ladesteuerung/archive/refs/heads/main.zip
@@ -49,7 +49,7 @@ sudo chown -R pi:pi /home/GEN24
 sudo chmod +x /home/GEN24/start_PythonScript.sh
 ```
 * Konfiguration der Ladesteuerung  
-In der `conifig.ini` alle nötigen Parameter anpassen, siehe hierzu auch `conifig.ini.info`  
+In der `conifig.ini` alle nötigen Parameter anpassen, siehe hierzu auch `conifig.ini.info` und die [README.md](/GEN24_Ladesteuerung#readme)
 
 * Crontabeinträge  
 `crontab -e`  # Editor wählen und folgende Einträge machen  
