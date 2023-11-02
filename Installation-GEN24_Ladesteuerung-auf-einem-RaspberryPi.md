@@ -44,6 +44,7 @@ sudo unzip main.zip
 sudo rm main.zip
 sudo mv GEN24_Ladesteuerung-main GEN24
 sudo chown -R pi:pi /home/GEN24
+chmod +x /home/GEN24/start_PythonScript.sh
 ```
 * Crontabeinträge  
 `crontab -e`  # Editor wählen und folgende Einträge machen  
