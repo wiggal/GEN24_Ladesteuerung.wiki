@@ -1,4 +1,4 @@
-(**ACHTUNG** Die Beschreibung ist aus dem Gedächnis erstellt und noch nicht überprüft)
+(**ACHTUNG:** Die Beschreibung ist aus dem Gedächnis erstellt und noch nicht überprüft)
 # :floppy_disk: Installation GEN24_Ladesteuerung auf einem RaspberryPi
 
 ## Von folgenden Voraussetzungen wird ausgegangen:  
