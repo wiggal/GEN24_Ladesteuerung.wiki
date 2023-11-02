@@ -1,3 +1,4 @@
+(**ACHTUNG** Die Beschreibung ist aus dem Gedächnis erstellt und noch nciht überprüft)
 # Installation GEN24_Ladesteuerung auf einem RaspberryPi
 
 ## Von folgenden Voraussetzungen wird ausgegangen:  
@@ -45,30 +46,29 @@ sudo mv GEN24_Ladesteuerung-main GEN24
 sudo chown -R pi:pi /home/GEN24
 ```
 * Crontabeinträge  
-crontab -e  # Editor wählen und folgende Einträge machen  
+`crontab -e`  # Editor wählen und folgende Einträge machen  
 ```
-*/5 06-16 * * * /DIR/start_PythonScript.sh SymoGen24Controller2.py schreiben
-33 5,8,10,12,14,19 * * * /DIR/start_PythonScript.sh WeatherDataProvider2.py
-8 5,7,9,11,13,15,17 * * * /DIR/start_PythonScript.sh Solarprognose_WeatherData.py
-1 6,8,11,13,15 * * * /DIR/start_PythonScript.sh Solcast_WeatherData.py
+*/5 06-16 * * * /home/GEN24/start_PythonScript.sh SymoGen24Controller2.py schreiben
+33 5,8,10,12,14,19 * * * /home/GEN24/start_PythonScript.sh WeatherDataProvider2.py
+8 5,7,9,11,13,15,17 * * * /home/GEN24/start_PythonScript.sh Solarprognose_WeatherData.py
+1 6,8,11,13,15 * * * /home/GEN24/start_PythonScript.sh Solcast_WeatherData.py
 #Crontab.log jeden Montag abräumen
-0 5 * * 1 mv /DIR/Crontab.log /DIR/Crontab.log_weg
+0 5 * * 1 mv /home/GEN24/Crontab.log /home/GEN24/Crontab.log_weg
 ```
-Editor mit schreiben beenden, folgende Meldung muss erscheinen, damit die Conjobs aktiv sind:
+* Editor mit schreiben beenden, folgende Meldung muss erscheinen, damit die Conjobs aktiv sind:  
 „crontab: installing new crontab“
 
-
-
-
-Apache und PHP auf RaspberryPi
-
+## Apache und PHP installieren und konfigurieren
+```
 sudo apt update && sudo apt upgrade
 sudo apt install apache2 php php-sqlite3
-Änderungen unter /etc/apache2/:
-# ApacheUser auf „pi“ und DokumetRoot auf /home/GEN24/html/ ändern
-# in /etc/apache2/apache2.conf /var/www nach /home/GEN24/html/ ändern
-# in /etc/apache2/envvars APACHE_RUN_USER und GROUP auf spo ändern
-# in /etc/apache2/sites-enabled/000-default.conf DocumentRoot /home/GEN24/html/ setzen.
+```
+Änderungen unter /etc/apache2/:  
+ApacheUser auf „pi“ und DokumetRoot auf /home/GEN24/html/ ändern
+```
+in /etc/apache2/apache2.conf /var/www nach /home/GEN24/html/ ändern
+in /etc/apache2/envvars APACHE_RUN_USER und GROUP auf "pi" ändern
+in /etc/apache2/sites-enabled/000-default.conf DocumentRoot /home/GEN24/html/ setzen.
 
-# Apache neu starten
+Apache neu starten
 sudo service apache2 restart
