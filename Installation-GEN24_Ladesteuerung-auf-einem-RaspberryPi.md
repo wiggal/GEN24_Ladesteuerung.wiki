@@ -23,10 +23,11 @@ SCHREIBEN → alles löschen → JA
 * MicroSD in Raspberry einlegen und warten bis er hochgefahren ist  
 
 ## Python Installationen  
+Die Pakte mit Versionsangabe (z.B. pyModbusTCP==v0.1.10)i sind nur unter der Version lauffähig.
 ```
 sudo apt install python3
 sudo apt install python3-pip
-sudo pip install pyModbusTCP==v0.1.10   # mit Version 0.2.x nicht lauffähig
+sudo pip install pyModbusTCP==v0.1.10
 sudo pip install pickledb
 sudo pip install pytz
 sudo pip install xmltodict
