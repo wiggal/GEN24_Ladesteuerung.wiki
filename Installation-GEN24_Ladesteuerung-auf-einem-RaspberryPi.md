@@ -2,9 +2,9 @@
 # :floppy_disk: Installation GEN24_Ladesteuerung auf einem RaspberryPi
 
 ## Von folgenden Voraussetzungen wird ausgegangen:  
-* Die Grundinstallation des PI auf der SD-Karte erfolgt auf einem Debian-Linux.  
-* Der Benutzer auf dem RaspberryPi ist der Standarduser „pi“  
-* Die Scripte von https://github.com/wiggal/GEN24_Ladesteuerung werden unter /home/GEN24 abgelegt  
+* Die Grundinstallation des RaspberryPI auf der SD-Karte erfolgt auf einem Debian-Linux.  
+* Der Benutzer auf dem RaspberryPi ist der Standard-USER „pi“  
+* Die Scripte von https://github.com/wiggal/GEN24_Ladesteuerung werden unter /home/GEN24/ abgelegt  
 
 ## Installation System:  
 * Raspberry Pi Imager installieren  
