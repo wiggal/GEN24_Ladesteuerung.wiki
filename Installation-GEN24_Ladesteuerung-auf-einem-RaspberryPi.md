@@ -16,7 +16,7 @@ SD-Karte wählen
 * Erweiterte Optionen   
 x	Hostname „raspberrrypi.local“  
 x	SSH aktivieren → Password zur Authentifizierung verwenden  
-x	Wifi einrichten → SSID = <Netzwerk> → Password … → Wifi-Land = DE  
+x	Wifi einrichten → SSID = "WLAN-Name" → Password "XXX" → Wifi-Land = DE  
 x	Spracheinstellungen → Zeitzone=Berlin → Tastaturlayout=de  
 Speichern  
 SCHREIBEN → alles löschen → JA  
