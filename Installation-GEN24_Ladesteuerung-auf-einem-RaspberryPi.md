@@ -49,7 +49,7 @@ sudo chown -R pi:pi /home/GEN24
 sudo chmod +x /home/GEN24/start_PythonScript.sh
 ```
 * Konfiguration der Ladesteuerung  
-In der `conifig.ini` alle nötigen Parameter anpassen, siehe hierzu auch `conifig.ini.info` und die [README.md](README.md)
+In der `conifig.ini` alle nötigen Parameter anpassen, siehe hierzu auch `conifig.ini.info` und die [README.md](../README.md)
 
 * Crontabeinträge  
 `crontab -e`  # Editor wählen und folgende Einträge machen  
