@@ -6,6 +6,8 @@
 * Der Benutzer auf dem RaspberryPi ist der Standard-USER „pi“  
 * Die Scripte von https://github.com/wiggal/GEN24_Ladesteuerung werden unter /home/GEN24/ abgelegt  
 
+Am besten die Scripte mit `git` holen, dann könen sie einfach upgedatet werden, ohne geänderte Dateien zu überschreiben.  
+
 ## Installation System:  
 * Raspberry Pi Imager installieren  
 `sudo apt install rpi-imager`  
