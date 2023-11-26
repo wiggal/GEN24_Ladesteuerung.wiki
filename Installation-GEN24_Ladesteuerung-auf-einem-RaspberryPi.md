@@ -8,6 +8,16 @@
 
 Am besten die Scripte mit `git` holen, dann könen sie einfach upgedatet werden, ohne geänderte Dateien zu überschreiben.  
 
+```
+# Erstinstallation unter /home/GEN24 (Verzeichnis ist noch leer)
+git clone https://github.com/wiggal/GEN24_Ladesteuerung.git .
+# Anpassungen in config.ini und php/config.php machen, oder aus früherer Installation übernehmen, evtl. auch PV_Daten.sqlite.
+# nun können die Neuerungen immer mit git geholt werden, ohne die Änderungen zu ünerschreiben
+# Update mit git
+git pull
+```
+
+
 ## Installation System:  
 * Raspberry Pi Imager installieren  
 `sudo apt install rpi-imager`  
