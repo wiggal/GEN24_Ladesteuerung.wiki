@@ -11,8 +11,9 @@ Am besten die Scripte mit `git` holen, dann könen sie einfach upgedatet werden,
 ```
 # Erstinstallation unter /home/GEN24 (Verzeichnis ist noch leer)
 git clone https://github.com/wiggal/GEN24_Ladesteuerung.git .
-# Anpassungen in config.ini und php/config.php machen, oder aus früherer Installation übernehmen, evtl. auch PV_Daten.sqlite.
-# nun können die Neuerungen immer mit git geholt werden, ohne die Änderungen zu ünerschreiben
+# Anpassungen in config.ini und php/config.php machen, oder aus früherer Installation übernehmen, 
+# evtl. auch PV_Daten.sqlite.
+# nun können die Neuerungen immer mit git geholt werden, ohne die Änderungen zu überschreiben
 # Update mit git
 git pull
 ```
