@@ -1,6 +1,7 @@
 Hier entsteht eine Sammlung von Fehlern, die bei der Installation aufgetreten sind:
 
 ***
+### Tipp 1:
 @modezz:
 - **Fehler**:  
 hello, also bei mir zickte numpy rum:
@@ -9,6 +10,7 @@ hello, also bei mir zickte numpy rum:
 sudo apt install libatlas3-base libgfortran5  
 
 ***
+### Tipp 2:
 - **Fehler**:  
 Die Linie für den Gesamtverbrauch im Tagesverbrauch ist stark gezackt, und geht häufig auf Null.  
 - **Ursache**:  
