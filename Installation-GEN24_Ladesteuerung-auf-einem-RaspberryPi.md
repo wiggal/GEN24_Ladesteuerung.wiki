@@ -67,7 +67,7 @@ In der `conifig.ini` alle nötigen Parameter anpassen, siehe hierzu auch `conifi
 * Crontabeinträge  
 `crontab -e`  # Editor wählen und folgende Einträge machen  
 ```
-*/5 06-16 * * * /home/GEN24/start_PythonScript.sh SymoGen24Controller2.py schreiben
+1-56/5 06-16 * * * /home/GEN24/start_PythonScript.sh SymoGen24Controller2.py schreiben
 33 5,8,10,12,14,19 * * * /home/GEN24/start_PythonScript.sh WeatherDataProvider2.py
 8 5,7,9,11,13,15,17 * * * /home/GEN24/start_PythonScript.sh Solarprognose_WeatherData.py
 1 6,8,11,13,15 * * * /home/GEN24/start_PythonScript.sh Solcast_WeatherData.py
