@@ -65,9 +65,10 @@ sudo chmod +x /home/GEN24/start_PythonScript.sh
 In der `conifig.ini` alle nötigen Parameter anpassen, siehe hierzu auch `conifig.ini.info` und die [README.md](../blob/main/README.md)
 
 * Crontabeinträge  
-`crontab -e`  # Editor wählen und folgende Einträge machen  
+`crontab -e`  # Editor wählen und folgende Einträge machen.  
+SymoGen24Controller2.py immer eine Minute nach vollen fünf Minuten ausführen (1-56/5), da der GEN24 die Daten immer etwa zur vollen fünf Minute bereitstellt. Da das Smartmeter die Daten aktuell hat, kann bei Ausführen von SymoGen24Controller2.py zu vollen fünf Minuten passieren, dass die Daten vom GEN24 noch nicht zur Verfügung stehen. Dadurch entstehen unschöne Zacken in den Tagesgrafik.
 ```
-1-56/5 06-16 * * * /home/GEN24/start_PythonScript.sh SymoGen24Controller2.py schreiben
+1-56/5 * * * * /home/GEN24/start_PythonScript.sh SymoGen24Controller2.py schreiben
 33 5,8,10,12,14,19 * * * /home/GEN24/start_PythonScript.sh WeatherDataProvider2.py
 8 5,7,9,11,13,15,17 * * * /home/GEN24/start_PythonScript.sh Solarprognose_WeatherData.py
 1 6,8,11,13,15 * * * /home/GEN24/start_PythonScript.sh Solcast_WeatherData.py
