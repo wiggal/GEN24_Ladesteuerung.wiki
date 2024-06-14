@@ -78,10 +78,19 @@ SymoGen24Controller2.py immer eine Minute nach vollen fünf Minuten ausführen (
 * Editor mit schreiben beenden, folgende Meldung muss erscheinen, damit die Conjobs aktiv sind:  
 „crontab: installing new crontab“
 
-## Apache und PHP installieren und konfigurieren
+## PHP installieren:
 ```
 sudo apt update && sudo apt upgrade
-sudo apt install apache2 php php-sqlite3
+sudo apt install php php-sqlite3
+```
+Wenn PHP installiert ist, kann durch die Variable `Einfacher_PHP_Webserver = 1` in der config.ini beim ersten Start von  `start_PythonScript.sh` automatisch der einfache PHP-Webserver gestartet werden. Die Webseite ist dann auf Prot:2424 erreichbar (z.B.: raspberrypi:2424)
+
+**_Alternativ kann auch der Webserver Apache installiert werden:_**
+
+## Apache installieren und konfigurieren:
+```
+sudo apt update && sudo apt upgrade
+sudo apt install apache2
 ```
 Änderungen der Apachekonfiguration unter /etc/apache2/:  
 ApacheUser auf „pi“ und DokumetRoot auf /home/GEN24/html/ ändern
