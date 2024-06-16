@@ -91,7 +91,10 @@ SymoGen24Controller2.py (oder http_SymoGen24Controller2.py) immer eine Minute na
 * Editor mit schreiben beenden, folgende Meldung muss erscheinen, damit die Conjobs aktiv sind:  
 „crontab: installing new crontab“
 
-## PHP installieren:
+## Webserver Installation:  
+Nich zwingend erforderlich, die prognosebasierte Ladesteuerung funktioniert auch ohne GUI (Webserver)  
+  
+**PHP installieren:**
 ```
 sudo apt update && sudo apt upgrade
 sudo apt install php php-sqlite3
@@ -101,7 +104,7 @@ Wenn PHP installiert ist, kann durch die Variable `Einfacher_PHP_Webserver = 1` 
 
 **_Alternativ kann auch der Webserver Apache installiert werden:_**
 
-## Apache installieren und konfigurieren:
+**Apache installieren und konfigurieren:**
 ```
 sudo apt update && sudo apt upgrade
 sudo apt install apache2
