@@ -116,3 +116,15 @@ ApacheUser auf „pi“ und DokumetRoot auf /home/GEN24/html/ ändern
 
 Apache neu starten  
 `sudo service apache2 restart`
+
+**Vorhandene Skripts:**
+1_tab_LadeSteuerung.php    ==>> Reservierung von großen PV-Mengen und feste manuelle Ladesteuerung  
+2_tab_EntladeSteuerung.php ==>>  EntladeSteuerung durch Eintrag in Tabelle und feste manuelle Entladesteuerung  
+3_tab_Hilfe.html           ==>> Hile zu Reservierung von großen PV-Mengen  
+4_tab_config_ini.php       ==>> Anzeigen und Editieren der config.ini  
+5_tab_Crontab_log.php      ==>> Anzeigen der Logdatei Crontab.log  
+6_tab_GEN24.php            ==>> lokaler Aufruf des GEN24  
+7_tab_Diagram.php          ==>> Diagramme über Produktion und Verbrauch  
+
+In der `html/config.php` können die tab_Skripte unter `$TAB_config` konfiguriert werden. Man kann den Namen ändern, Tab's die nicht benötigt werden ausblenden, den Tab der beim Start geladen wird auswählen und eigene Skripts als "Tab" einbinden. 
+
