@@ -51,7 +51,7 @@ sudo pip install ping3
 
 ## Skripte GEN24_Ladesteuerung installieren  
 * Verzeichnis /home/GEN24 erzeugen, Scripte downloaden, entpacken und Rechte setzen.  
-  Die Befehle müssen mit `sudo` ausgeführt erden, da unter `/home/` nur `root` Schreibrechte hat.
+  Die Befehle müssen mit `sudo` ausgeführt werden, da unter `/home/` nur `root` Schreibrechte hat.
 ```
 cd /home/
 sudo wget https://github.com/wiggal/GEN24_Ladesteuerung/archive/refs/heads/main.zip
@@ -84,6 +84,7 @@ sudo apt update && sudo apt upgrade
 sudo apt install php php-sqlite3
 ```
 Wenn PHP installiert ist, kann durch die Variable `Einfacher_PHP_Webserver = 1` in der config.ini beim ersten Start von  `start_PythonScript.sh` automatisch der einfache PHP-Webserver gestartet werden. Die Webseite ist dann auf Prot:2424 erreichbar (z.B.: raspberrypi:2424). Ab Version 0.20.3
+
 
 **_Alternativ kann auch der Webserver Apache installiert werden:_**
 
