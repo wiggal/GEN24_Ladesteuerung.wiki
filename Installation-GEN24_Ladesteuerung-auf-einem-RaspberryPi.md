@@ -5,8 +5,10 @@
 * Die Grundinstallation des RaspberryPI auf der SD-Karte erfolgt auf einem Debian-Linux.  
 * Der Benutzer auf dem RaspberryPi ist der Standard-USER „pi“  
 * Die Scripte von https://github.com/wiggal/GEN24_Ladesteuerung werden unter /home/GEN24/ abgelegt  
-
-
+  
+Bei Verwendung von **SymoGen24Controller2.py** ist Voraussetzung, dass "Slave als Modbus TCP" am GEN24 aktiv 
+und auf "int + SF" gestellt ist.  
+Bei Verwendung von **http_SymoGen24Controller2.py** wird Modbus nicht benötigt.  
 
 ## Installation System:  
 * Raspberry Pi Imager installieren  
