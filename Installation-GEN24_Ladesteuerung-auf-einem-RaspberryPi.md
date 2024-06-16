@@ -94,7 +94,7 @@ SymoGen24Controller2.py (oder http_SymoGen24Controller2.py) immer eine Minute na
 „crontab: installing new crontab“
 
 ## Webserver Installation:  
-Nich zwingend erforderlich, die prognosebasierte Ladesteuerung funktioniert auch ohne GUI (Webserver)  
+Nicht zwingend erforderlich, die prognosebasierte Ladesteuerung funktioniert auch ohne GUI (Webserver)  
   
 **PHP installieren:**
 ```
