@@ -62,6 +62,7 @@ sudo mv GEN24_Ladesteuerung-main GEN24
 sudo chown -R pi:pi /home/GEN24
 sudo chmod +x /home/GEN24/start_PythonScript.sh
 ```
+**Konfiguration:**
 * Konfiguration der Ladesteuerung  
 In der `conifig.ini` alle nötigen Parameter anpassen, siehe hierzu auch `conifig.ini.info` und die [README.md](../blob/main/README.md)
 
