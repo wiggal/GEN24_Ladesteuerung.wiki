@@ -68,15 +68,26 @@ In der `conifig.ini` alle nötigen Parameter anpassen, siehe hierzu auch `conifi
 
 * Crontabeinträge  
 `crontab -e`  # Editor wählen und folgende Einträge machen.  
-SymoGen24Controller2.py immer eine Minute nach vollen fünf Minuten ausführen (1-56/5), da der GEN24 die Daten immer etwa zur vollen fünf Minute bereitstellt. Da das Smartmeter die Daten aktuell hat, kann bei Ausführen von SymoGen24Controller2.py zu vollen fünf Minuten passieren, dass die Daten vom GEN24 noch nicht zur Verfügung stehen. Dadurch entstehen unschöne Zacken in den Tagesgrafik.
+SymoGen24Controller2.py (oder http_SymoGen24Controller2.py) immer eine Minute nach vollen fünf Minuten ausführen (1-56/5), da der GEN24 die Daten immer etwa zur vollen fünften Minute bereitstellt. Da das Smartmeter die Daten aktuell hat, kann bei Ausführen von SymoGen24Controller2.py zur vollen fünften Minuten passieren, dass die Daten vom GEN24 noch nicht zur Verfügung stehen. Dadurch entstehen unschöne Zacken in den Tagesgrafik.
+
 ```
-1-56/5 * * * * /home/GEN24/start_PythonScript.sh SymoGen24Controller2.py schreiben
-33 5,8,10,12,14,19 * * * /home/GEN24/start_PythonScript.sh WeatherDataProvider2.py
-8 5,7,9,11,13,15,17 * * * /home/GEN24/start_PythonScript.sh Solarprognose_WeatherData.py
-1 6,8,11,13,15 * * * /home/GEN24/start_PythonScript.sh Solcast_WeatherData.py
-#Crontab.log jeden Montag abräumen
-0 5 * * 1 mv /home/GEN24/Crontab.log /home/GEN24/Crontab.log_weg
+1-56/5 * * * * /DIR/start_PythonScript.sh SymoGen24Controller2.py schreiben
 ```
+**ODER!!**
+```
+1-56/5 * * * * /DIR/start_PythonScript.sh http_SymoGen24Controller2.py schreiben
+```
+**ACHTUNG:** nur den Wetterdienst eintragen, den ihr verwenden wollt.
+```
+33 5,8,10,12,14 * * * /DIR/start_PythonScript.sh WeatherDataProvider2.py
+8 5,7,9,11,13,15 * * * /DIR/start_PythonScript.sh Solarprognose_WeatherData.py
+0 6,8,11,13,15 * * * /DIR/start_PythonScript.sh Solcast_WeatherData.py
+```
+**Crontab.log jeden Montag abräumen**
+```
+0 5 * * 1 mv /DIR/Crontab.log /DIR/Crontab.log_weg
+```
+
 * Editor mit schreiben beenden, folgende Meldung muss erscheinen, damit die Conjobs aktiv sind:  
 „crontab: installing new crontab“
 
