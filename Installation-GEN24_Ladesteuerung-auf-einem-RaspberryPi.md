@@ -6,17 +6,6 @@
 * Der Benutzer auf dem RaspberryPi ist der Standard-USER „pi“  
 * Die Scripte von https://github.com/wiggal/GEN24_Ladesteuerung werden unter /home/GEN24/ abgelegt  
 
-Am besten die Scripte mit `git` holen, dann könen sie einfach upgedatet werden, ohne geänderte Dateien zu überschreiben.  
-
-```
-# Erstinstallation unter /home/GEN24 (Verzeichnis ist noch leer)
-git clone https://github.com/wiggal/GEN24_Ladesteuerung.git .
-# Anpassungen in config.ini und php/config.php machen, oder aus früherer Installation übernehmen, 
-# evtl. auch PV_Daten.sqlite.
-# nun können die Neuerungen immer mit git geholt werden, ohne die Änderungen zu überschreiben
-# Update mit git
-git pull
-```
 
 
 ## Installation System:  
@@ -50,6 +39,18 @@ sudo pip install ping3
 ```  
 
 ## Skripte GEN24_Ladesteuerung installieren  
+Am besten die Scripte mit `git` holen, dann könen sie einfach upgedatet werden, ohne geänderte Dateien zu überschreiben.  
+
+```
+# Erstinstallation Verzeichnis /home/GEN24 erzeugen:
+git clone https://github.com/wiggal/GEN24_Ladesteuerung.git .
+# Anpassungen in config.ini und php/config.php machen, oder aus früherer Installation übernehmen, 
+# evtl. auch PV_Daten.sqlite.
+# nun können die Neuerungen immer mit git geholt werden, ohne die Änderungen zu überschreiben
+# Update mit git
+git pull
+```
+**Alternativ:**
 * Verzeichnis /home/GEN24 erzeugen, Scripte downloaden, entpacken und Rechte setzen.  
   Die Befehle müssen mit `sudo` ausgeführt werden, da unter `/home/` nur `root` Schreibrechte hat.
 ```
