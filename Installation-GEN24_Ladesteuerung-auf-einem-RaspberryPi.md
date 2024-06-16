@@ -125,8 +125,8 @@ Apache neu starten
 5_tab_Crontab_log.php      ==>> Anzeigen der Logdatei Crontab.log  
 6_tab_GEN24.php            ==>> lokaler Aufruf des GEN24  
 7_tab_Diagram.php          ==>> Diagramme über Produktion und Verbrauch  
-8_tab_Diagram.php          ==>> Diagramm Quelle und Ziel der Energie
-9_tab_settigs.php          ==>> Settings, ändern der Startparameter der Ladesteuerung.  
+8_tab_Diagram.php          ==>> Diagramm Quelle und Ziel der Energie  
+9_tab_settigs.php          ==>> Settings, ändern der Startparameter der Ladesteuerung  
 
 In der `html/config.php` können die tab_Skripte unter `$TAB_config` konfiguriert werden. Man kann den Namen ändern, Tab's die nicht benötigt werden ausblenden, den Tab der beim Start geladen wird auswählen und eigene Skripts als "Tab" einbinden. 
 
