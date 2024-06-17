@@ -94,14 +94,14 @@ SymoGen24Controller2.py (oder http_SymoGen24Controller2.py) immer eine Minute na
 „crontab: installing new crontab“
 
 ## Webserver Installation:  
-Nicht zwingend erforderlich, die prognosebasierte Ladesteuerung funktioniert auch ohne GUI (Webserver)  
+Nicht zwingend erforderlich, die prognosebasierte Ladesteuerung funktioniert auch ohne WebUI (Webserver)  
   
 **PHP installieren:**
 ```
 sudo apt update && sudo apt upgrade
 sudo apt install php php-sqlite3
 ```
-Wenn PHP installiert ist, kann durch die Variable `Einfacher_PHP_Webserver = 1` in der config.ini beim ersten Start von  `start_PythonScript.sh` automatisch der einfache PHP-Webserver gestartet werden. Die Webseite ist dann auf Prot:2424 erreichbar (z.B.: raspberrypi:2424). **Ab Version 0.21**
+Wenn PHP installiert ist, kann durch die Variable `Einfacher_PHP_Webserver = 1` in der config.ini beim ersten Start von  `start_PythonScript.sh` automatisch der einfache PHP-Webserver gestartet werden. Die Webseite ist dann auf Port:2424 erreichbar (z.B.: raspberrypi:2424). **Ab Version 0.21**
 
 
 **_Alternativ kann auch der Webserver Apache installiert werden:_**
