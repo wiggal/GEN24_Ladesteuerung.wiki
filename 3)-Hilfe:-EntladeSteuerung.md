@@ -1,6 +1,4 @@
-<p>
-<font style="font-size: 24pt"><b><span style="background: #2E64FE">TAB</span>--&gt; EntladeSteuerung</b></font></p>
-<br/>
+# TAB--> EntladeSteuerung
 
 <p>Unter &quot;Feste Entladegrenze &quot; kann die
 maximale Entladeleistung in<br/> den Schritten 0, 20, 40, 60, 80 oder 100
