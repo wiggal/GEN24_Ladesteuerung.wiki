@@ -125,7 +125,6 @@ Apache neu starten
 **Vorhandene Skripts:**  
 1_tab_LadeSteuerung.php    ==>> Reservierung von großen PV-Mengen und feste manuelle Ladesteuerung  
 2_tab_EntladeSteuerung.php ==>>  EntladeSteuerung durch Eintrag in Tabelle und feste manuelle Entladesteuerung  
-3_tab_Hilfe.html           ==>> Hile zu Reservierung von großen PV-Mengen  
 4_tab_config_ini.php       ==>> Anzeigen und Editieren der config.ini  
 5_tab_Crontab_log.php      ==>> Anzeigen der Logdatei Crontab.log  
 6_tab_GEN24.php            ==>> lokaler Aufruf des GEN24  
