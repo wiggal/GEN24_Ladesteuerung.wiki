@@ -10,3 +10,9 @@ hello, also bei mir zickte numpy rum:
 sudo apt install libatlas3-base libgfortran5  
 
 ***
+### Tipp 2:
+- **Fehler**:  
+Zeitversatz in Prognosedaten von solarprognose.de
+
+- **Lösung**:  
+Bei solarprognose.de darf unter Benutzereinstellungen der Punkt `Verwende die Benutzerzeitzone in der API` **NICHT** angehackt werden, sonst hat man bei den Prognosen eine Zeitversatz von einer Stunde (bei Sommerzeit zwei Stunden).
