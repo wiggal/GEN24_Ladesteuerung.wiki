@@ -48,8 +48,7 @@ Am besten die Scripte mit `git` holen, dann könen sie einfach upgedatet werden,
 git clone https://github.com/wiggal/GEN24_Ladesteuerung.git .
 # Die CONFIG/XY.ini's nach CONFIG/XY_priv.ini's und die html/config.php nach html/config_priv.php kopieren.
 # Anpassungen in den CONFIG/XY_priv.ini's und in html/config_priv.php machen.
-# evtl. auch PV_Daten.sqlite.
-# nun können die Neuerungen immer mit git geholt werden, ohne die Änderungen zu überschreiben
+# Nun können die Neuerungen immer mit git geholt werden, ohne die Änderungen zu überschreiben
 # Update mit git
 git pull
 ```
@@ -126,7 +125,7 @@ Apache neu starten
 **Vorhandene Skripts:**  
 1_tab_LadeSteuerung.php    ==>> Reservierung von großen PV-Mengen und feste manuelle Ladesteuerung  
 2_tab_EntladeSteuerung.php ==>>  EntladeSteuerung durch Eintrag in Tabelle und feste manuelle Entladesteuerung  
-4_tab_config_ini.php       ==>> Anzeigen und Editieren der CONFIG/XY_priv.ini's
+4_tab_config_ini.php       ==>> Anzeigen und Editieren der CONFIG/XY_priv.ini's  
 5_tab_Crontab_log.php      ==>> Anzeigen der Logdatei Crontab.log  
 6_tab_GEN24.php            ==>> lokaler Aufruf des GEN24  
 7_tab_Diagram.php          ==>> Diagramme über Produktion und Verbrauch  
