@@ -46,7 +46,8 @@ Am besten die Scripte mit `git` holen, dann könen sie einfach upgedatet werden,
 ```
 # Erstinstallation Verzeichnis /home/GEN24 erzeugen:
 git clone https://github.com/wiggal/GEN24_Ladesteuerung.git .
-# Anpassungen in config.ini und php/config.php machen, oder aus früherer Installation übernehmen, 
+# Die CONFIG/XY.ini's nach CONFIG/XY_priv.ini's und die html/config.php nach html/config_priv.php kopieren.
+# Anpassungen in den CONFIG/XY_priv.ini's und in html/config_priv.php machen.
 # evtl. auch PV_Daten.sqlite.
 # nun können die Neuerungen immer mit git geholt werden, ohne die Änderungen zu überschreiben
 # Update mit git
@@ -101,7 +102,7 @@ Nicht zwingend erforderlich, die prognosebasierte Ladesteuerung funktioniert auc
 sudo apt update && sudo apt upgrade
 sudo apt install php php-sqlite3
 ```
-Wenn PHP installiert ist, kann durch die Variable `Einfacher_PHP_Webserver = 1` in der config.ini beim ersten Start von  `start_PythonScript.sh` automatisch der einfache PHP-Webserver gestartet werden. Die Webseite ist dann auf Port:2424 erreichbar (z.B.: raspberrypi:2424). **Ab Version 0.21**
+Wenn PHP installiert ist, kann durch die Variable `Einfacher_PHP_Webserver = 1` in der CONFIG/default_priv.ini beim ersten Start von  `start_PythonScript.sh` automatisch der einfache PHP-Webserver gestartet werden. Die Webseite ist dann auf Port:2424 erreichbar (z.B.: raspberrypi:2424). **Ab Version 0.21**
 
 
 **_Alternativ kann auch der Webserver Apache installiert werden:_**
@@ -125,12 +126,12 @@ Apache neu starten
 **Vorhandene Skripts:**  
 1_tab_LadeSteuerung.php    ==>> Reservierung von großen PV-Mengen und feste manuelle Ladesteuerung  
 2_tab_EntladeSteuerung.php ==>>  EntladeSteuerung durch Eintrag in Tabelle und feste manuelle Entladesteuerung  
-4_tab_config_ini.php       ==>> Anzeigen und Editieren der config.ini  
+4_tab_config_ini.php       ==>> Anzeigen und Editieren der CONFIG/XY_priv.ini's
 5_tab_Crontab_log.php      ==>> Anzeigen der Logdatei Crontab.log  
 6_tab_GEN24.php            ==>> lokaler Aufruf des GEN24  
 7_tab_Diagram.php          ==>> Diagramme über Produktion und Verbrauch  
 8_tab_Diagram.php          ==>> Diagramm Quelle und Ziel der Energie  
 9_tab_settigs.php          ==>> Settings, ändern der Startparameter der Ladesteuerung  
 
-In der `html/config.php` können die tab_Skripte unter `$TAB_config` konfiguriert werden. Man kann den Namen ändern, Tab's die nicht benötigt werden ausblenden, den Tab der beim Start geladen wird auswählen und eigene Skripts als "Tab" einbinden. 
+In der `html/config_priv.php` können die tab_Skripte unter `$TAB_config` konfiguriert werden. Man kann den Namen ändern, Tab's die nicht benötigt werden ausblenden, den Tab der beim Start geladen wird auswählen und eigene Skripts als "Tab" einbinden. 
 
