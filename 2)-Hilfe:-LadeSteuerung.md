@@ -1,4 +1,5 @@
 # TAB--> LadeSteuerung
+(Stand: 09.08.2024)
 
 Unter "Ladegrenze" kann ausgewählt werden, wie die Hausakkuladung erfolgen soll:
 
