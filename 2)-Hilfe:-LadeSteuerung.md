@@ -2,13 +2,24 @@
 
 Unter "Ladegrenze" kann ausgewählt werden, wie die Hausakkuladung erfolgen soll:
 
-„AUTO“ = Automatische Ladesteuerung nach Prognose
-
-„AUS“    = Batterieladung wird ausgeschaltet                 
-
-„HALB“ = Batterieladung erfolgt mit halber "MaxLadung"
-
-„VOLL“ = Batterieladung erfolgt mit voller "MaxLadung"  
+   <table>
+    <tr>
+    <td>
+	<p>„AUTO“ = angehakt</p>
+    </td>
+    <td>
+    <p>Automatische Ladesteuerung nach Prognose </p>
+    </td>
+    </tr>
+    <tr>
+    <td>
+	<p>„AUTO“ = <b>NICHT</b> angehakt</p>
+    </td>
+    <td>
+	<p>Batterieladung erfolgt mit der eingestellten Prozentzahl der <b>&quot;maximalen Ladeleisung&quot;</b> des GEN24. </p>
+    </td>
+    </tr>
+    </table>
 
 In der Prognosetabelle können in den Spalten vier und fünf
 PV-Leistungen in KW zur Reservierung eingetragen werden.
