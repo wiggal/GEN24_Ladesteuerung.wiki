@@ -1,10 +1,11 @@
 # TAB--> EntladeSteuerung
+(Stand: 09.08.2024)
 
 <center>
 <p>Unter &quot;Feste Entladegrenze &quot; kann die
 maximale Entladeleistung in <br/> 
 Prozent der <b>WR-Entladeleistung</b> fest eingestellt werden.</p>
-<p>In der Entladetabelle können Leistungen in KW z</center>ur Steuerung der Akkuentladung eingetragen werden.<br/> 
+<p>In der Entladetabelle können Leistungen in KW zur Steuerung der Akkuentladung eingetragen werden.<br/> 
 <b>Kleinster funktionierender Wert ist 0.1(KW)</b><br>
 <br/>
 Je nach Eintrag in den Spalten "Verbrauchsgrenze Entladung" und "Feste Entladegrenze"<br/>
