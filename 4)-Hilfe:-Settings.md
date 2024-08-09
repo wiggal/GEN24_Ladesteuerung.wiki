@@ -1,12 +1,6 @@
 # Settings
 (Stand: 09.08.2024)
-
-<br><br>
-<center>
-
-
-<font style="font-size: 24pt"><b><span style="background: #FB5555">Settings</span></b></font>
-<br> <br>
+<br>
 
 <p><b>ACHTUNG:</b> Diese Einstellungen überschreiben, außer beim Punkt 'unverändert lassen', die Aufrufparameter (z.B. vom Cronjob)!
 <br>
