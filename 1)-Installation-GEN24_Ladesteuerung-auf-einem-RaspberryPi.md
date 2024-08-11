@@ -51,6 +51,7 @@ git clone https://github.com/wiggal/GEN24_Ladesteuerung.git .
 # Nun können die Neuerungen immer mit git geholt werden, ohne die Änderungen zu überschreiben
 # Update mit git
 git pull
+# Tipp: Dateien die zukünftig nicht mehr überschieben werden sollen (z.B. weatherData.json) in die Datei .gitignore aufnehmen.
 ```
 **Alternativ:**
 * Verzeichnis /home/GEN24 erzeugen, Scripte downloaden, entpacken und Rechte setzen.  
