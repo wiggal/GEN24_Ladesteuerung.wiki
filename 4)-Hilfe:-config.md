@@ -1,6 +1,7 @@
-<html>
-</head>
-<body>
+# TAB--> Settings
+(Stand: 09.08.2024)
+<br>
+
 <div class="hilfe" align="right"> <a href="4_tab_config_ini.php"><b>Zurück</b></a></div>
 <div class="hilfe" align="center"><b>  Hilfe zur Konfiguration der Ladesteuerung </b></div>
 <br><br><center>
@@ -291,5 +292,4 @@
 <tr><td colspan="2"><input type="hidden" name="Zeile[53]" value='' ></td></tr>
 <tr><td colspan="2"><input type="hidden" name="Zeile[54]" value='' ></td></tr>
 </table>
-</body>
-</html>
+
