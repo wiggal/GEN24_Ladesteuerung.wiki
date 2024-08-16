@@ -31,13 +31,12 @@ Die Pakte mit Versionsangabe (z.B. pyModbusTCP==v0.1.10) sind nur unter dieser V
 ```
 sudo apt install python3
 sudo apt install python3-pip
-sudo pip install pyModbusTCP==v0.1.10
-sudo pip install pickledb
 sudo pip install pytz
-sudo pip install xmltodict
-sudo pip install NumPy==v1.23.1
 sudo pip install requests
 sudo pip install ping3
+# Ab hier nur für Modbusversion nötig
+sudo pip install NumPy==v1.23.1
+sudo pip install pyModbusTCP==v0.1.10
 ```  
 
 ## Skripte GEN24_Ladesteuerung installieren  
