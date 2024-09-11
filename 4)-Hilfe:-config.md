@@ -1,3 +1,5 @@
+
+[4_Hilfe.pdf](https://github.com/user-attachments/files/16963857/4_Hilfe.pdf)
 # TAB--> Settings
 (Stand: 09.08.2024)
 <br>
