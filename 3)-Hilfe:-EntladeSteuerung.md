@@ -1,5 +1,5 @@
 # TAB--> EntladeSteuerung
-(Stand: 09.08.2024)
+(Stand: 21.10.2024)
 
 <center>
 <p>Unter &quot;Feste Entladegrenze &quot; kann die
@@ -17,6 +17,7 @@ hat dies folgende Auswirkung:<br/>
 <tr> <td>„leer“</td> <td>0.8</td> <td>die Entladebegrenzung wird die ganze Stunde auf 0.8KW gesetzt.</td> </tr>
 <tr> <td>8.5</td> <td>„leer“</td> <td>die Entladebegrenzung wird auf (Verbrauch - 8.5)KW gesetzt, wenn der Verbrauch 8.5KW übersteigt, sonst auf den Wert von "Feste Entladegrenze %".</td> </tr>
 <tr> <td>8.5</td> <td>0.8</td> <td>die Entladebegrenzung wird auf 0.8KW gesetzt, wenn der Verbrauch 8.5KW übersteig, sonst auf den Wert von "Feste Entladegrenze %".</td> </tr>
+<tr> <td>„leer“</td> <td>-0.8</td> <td>bei einem <b>negativen</b> Wert im Feld "Feste Grenze" erfolgt eine Zwangsladung mit den eingetragenen kW. </td></tr>
 </table>
 
 <br/><br/>
