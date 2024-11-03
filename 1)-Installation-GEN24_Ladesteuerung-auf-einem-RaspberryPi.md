@@ -1,13 +1,14 @@
-(**ACHTUNG:** Die Beschreibung ist aus dem Gedächnis erstellt und noch nicht überprüft)
+(**ACHTUNG:** Die Beschreibung kann in Einzelpunkten abweichend sein.)  
+Überarbeitet am 03.11.2024 wegen Wegfall Modbusversion
 # :floppy_disk: Installation GEN24_Ladesteuerung auf einem RaspberryPi
 
 ## Von folgenden Voraussetzungen wird ausgegangen:  
-* Die Grundinstallation des RaspberryPI auf der SD-Karte erfolgt auf einem Debian-Linux.  
+* Die Grundinstallation des RaspberryPi auf der SD-Karte erfolgt auf einem Debian-Linux.  
 * Der Benutzer auf dem RaspberryPi ist der Standard-USER „pi“  
 * Die Scripte von https://github.com/wiggal/GEN24_Ladesteuerung werden unter /home/GEN24/ abgelegt  
   
-Bei Verwendung von **SymoGen24Controller2.py** ist Voraussetzung, dass "Slave als Modbus TCP" am GEN24 aktiv 
-und auf "int + SF" gestellt ist.  
+~~Bei Verwendung von **SymoGen24Controller2.py** ist Voraussetzung, dass "Slave als Modbus TCP" am GEN24 aktiv 
+und auf "int + SF" gestellt ist.~~  
 Bei Verwendung von **http_SymoGen24Controller2.py** wird Modbus nicht benötigt.  
 
 ## Installation System:  
@@ -34,11 +35,11 @@ sudo apt install python3-pip
 sudo pip install pytz
 sudo pip install requests
 sudo pip install ping3
-# Ab hier nur für Modbusversion nötig
-sudo pip install NumPy==v1.23.1
-sudo pip install pyModbusTCP==v0.1.10
-```  
-
+```
+~~# Ab hier nur für Modbusversion nötig  
+sudo pip install NumPy==v1.23.1  
+sudo pip install pyModbusTCP==v0.1.10~~  
+  
 ## Skripte GEN24_Ladesteuerung installieren  
 Am besten die Scripte mit `git` holen, dann könen sie einfach upgedatet werden, ohne geänderte Dateien zu überschreiben.  
 
@@ -66,20 +67,17 @@ sudo chmod +x /home/GEN24/start_PythonScript.sh
 ```
 **Konfiguration:**
 * Konfiguration der Ladesteuerung  
-In der `conifig.ini` alle nötigen Parameter anpassen, siehe hierzu auch `conifig.ini.info` und die [README.md](../blob/main/README.md)
+Die jeweilige CONFIG/XY.ini nach CONFIG/XY_priv.ini und die html/config.php nach html/config_priv.php kopieren.
+Anpassungen in den CONFIG/XY_priv.ini's und in html/config_priv.php machen, siehe auch die jeweils verlinkte Hilfe in der WebUI, bzw. hier im Wiki
 
 * Crontabeinträge  
 `crontab -e`  # Editor wählen und folgende Einträge machen.  
-SymoGen24Controller2.py (oder http_SymoGen24Controller2.py) immer eine Minute nach vollen fünf Minuten ausführen (1-56/5), da der GEN24 die Daten immer etwa zur vollen fünften Minute bereitstellt. Da das Smartmeter die Daten aktuell hat, kann bei Ausführen von SymoGen24Controller2.py zur vollen fünften Minuten passieren, dass die Daten vom GEN24 noch nicht zur Verfügung stehen. Dadurch entstehen unschöne Zacken in den Tagesgrafik.
+http_SymoGen24Controller2.py immer eine Minute nach vollen zehn Minuten ausführen (1-56/10), da der GEN24 die Daten immer etwa zur vollen fünften Minute bereitstellt. Da das Smartmeter die Daten aktuell hat, kann beim Ausführen zur vollen fünften Minute passieren, dass die Daten vom GEN24 noch nicht zur Verfügung stehen. Dadurch entstehen unschöne Zacken in der Tagesgrafik.
 
 ```
-1-56/5 * * * * /DIR/start_PythonScript.sh SymoGen24Controller2.py schreiben
+1-56/10 * * * * /DIR/start_PythonScript.sh http_SymoGen24Controller2.py schreiben
 ```
-**ODER!!**
-```
-1-56/5 * * * * /DIR/start_PythonScript.sh http_SymoGen24Controller2.py schreiben
-```
-**ACHTUNG:** nur den Wetterdienst eintragen, den ihr verwenden wollt.
+**ACHTUNG:** nur den Wetterdienst eintragen, den ihr verwenden wollt, bzw. die als Backup dienen nur einmal am Tag.
 ```
 33 5,8,10,12,14 * * * /DIR/start_PythonScript.sh WeatherDataProvider2.py
 8 5,7,9,11,13,15 * * * /DIR/start_PythonScript.sh Solarprognose_WeatherData.py
