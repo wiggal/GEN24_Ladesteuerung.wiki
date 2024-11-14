@@ -28,13 +28,15 @@ SCHREIBEN → alles löschen → JA
 * MicroSD in Raspberry einlegen und warten bis er hochgefahren ist  
 
 ## Python Installationen  
-Die Pakte mit Versionsangabe (z.B. pyModbusTCP==v0.1.10) sind nur unter dieser Version lauffähig.
 ```
 sudo apt install python3
 sudo apt install python3-pip
 sudo pip install pytz
 sudo pip install requests
 sudo pip install ping3
+sudo pip install numpy
+sudo pip install pandas
+sudo pip install scikit-learn
 ```
 ~~# Ab hier nur für Modbusversion nötig  
 sudo pip install NumPy==v1.23.1  
