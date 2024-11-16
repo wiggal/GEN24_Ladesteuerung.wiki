@@ -1,5 +1,5 @@
 (**ACHTUNG:** Die Beschreibung kann in Einzelpunkten abweichend sein.)  
-Überarbeitet am 03.11.2024 wegen Wegfall Modbusversion
+Überarbeitet am 16.11.2024 wegen Wegfall Modbusversion
 # :floppy_disk: Installation GEN24_Ladesteuerung auf einem RaspberryPi
 
 ## Von folgenden Voraussetzungen wird ausgegangen:  
