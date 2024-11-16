@@ -7,8 +7,6 @@
 * Der Benutzer auf dem RaspberryPi ist der Standard-USER „pi“  
 * Die Scripte von https://github.com/wiggal/GEN24_Ladesteuerung werden unter /home/GEN24/ abgelegt  
   
-~~Bei Verwendung von **SymoGen24Controller2.py** ist Voraussetzung, dass "Slave als Modbus TCP" am GEN24 aktiv 
-und auf "int + SF" gestellt ist.~~  
 Bei Verwendung von **http_SymoGen24Controller2.py** wird Modbus nicht benötigt.  
 
 ## Installation System:  
@@ -37,11 +35,7 @@ sudo pip install ping3
 sudo pip install numpy
 sudo pip install pandas
 sudo pip install scikit-learn
-```
-~~# Ab hier nur für Modbusversion nötig  
-sudo pip install NumPy==v1.23.1  
-sudo pip install pyModbusTCP==v0.1.10~~  
-  
+``` 
 ## Skripte GEN24_Ladesteuerung installieren  
 Am besten die Scripte mit `git` holen, dann könen sie einfach upgedatet werden, ohne geänderte Dateien zu überschreiben.  
 
