@@ -1,7 +1,23 @@
 Hier entsteht eine Sammlung von Fehlern, die bei der Installation aufgetreten sind:
 
 ***
-### Tipp 1:
+### Tipp (17.11.2024):
+- **Fehler**:  
+Bei der Installation der Pythonpakete mit z.B. `sudo pip install pytz` tritt folgender Fehler auf:
+```
+error: externally-managed-environment
+× This environment is externally managed
+╰─> To install Python packages system-wide, try apt install
+    python3-xyz, where xyz is the package you are trying to
+    install.
+..............
+```
+
+- **Lösung**:  
+`sudo pip install pytz --break-system-packages`
+
+***
+### Tipp:
 @modezz:
 - **Fehler**:  
 hello, also bei mir zickte numpy rum:
@@ -10,7 +26,7 @@ hello, also bei mir zickte numpy rum:
 sudo apt install libatlas3-base libgfortran5  
 
 ***
-### Tipp 2:
+### Tipp:
 - **Fehler**:  
 Zeitversatz in Prognosedaten von solarprognose.de
 
