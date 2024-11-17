@@ -1,14 +1,13 @@
 (**ACHTUNG:** Die Beschreibung kann in Einzelpunkten abweichend sein.)  
-Überarbeitet am 16.11.2024 wegen Wegfall Modbusversion
+Überarbeitet am 17.11.2024 wegen Wegfall Modbusversion
 # :floppy_disk: Installation GEN24_Ladesteuerung auf einem RaspberryPi
 
 ## Von folgenden Voraussetzungen wird ausgegangen:  
 * Die Grundinstallation des RaspberryPi auf der SD-Karte erfolgt auf einem Debian-Linux.  
 * Der Benutzer auf dem RaspberryPi ist der Standard-USER „pi“  
 * Die Scripte von https://github.com/wiggal/GEN24_Ladesteuerung werden unter /home/GEN24/ abgelegt  
+* Zu Fehlern und Problemen siehe auch [Tipps-und-Tricks](https://github.com/wiggal/GEN24_Ladesteuerung/wiki/Tipps-und-Tricks)
   
-Bei Verwendung von **http_SymoGen24Controller2.py** wird Modbus nicht benötigt.  
-
 ## Installation System:  
 * Raspberry Pi Imager installieren  
 `sudo apt install rpi-imager`  
