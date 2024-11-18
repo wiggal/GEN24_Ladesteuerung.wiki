@@ -4,5 +4,5 @@
 
 - Das Tool DynamicPriceCheck.py trägt die erforderlichen Zwangsladungen automatisch ein.
 Der Aufruf `start_PythonScript.sh DynamicPriceCheck.py schreiben` erfolgt entweder manuell, oder immer kurz vor einer vollen Stunde. Ohne den Parameter schreiben erfolgt nur eine Analyse, und es wird nichts in die Tabelle ENTLadeStrg geschrieben.
-  - Als Erstes prüft DynamicPriceCheck.py, ob in CONFIG/Prog_Steuerung.sqlite kein Lastprofil vorhanden ist, oder ob es älter ist als zwei Wochen. Wenn ja, erzeugt es aus den Daten der Loggingdatenbank PV_Daten.sqlite (es müssen mindestens Daten von sieben Tage vorhanden sein) ein Lastprofil, und speichert es in CONFIG/Prog_Steuerung.sqlite.
-  - Parameter für die Zwangsladung werden in der CONFIG/dynprice_priv.ini gesetzt.
+  - Als Erstes prüft DynamicPriceCheck.py, ob in CONFIG/Prog_Steuerung.sqlite ein Lastprofil vorhanden ist, oder ob es älter ist als die eingestellten Tage (`CONFIG/dynprice_priv.ini ==>> LastprofilNeuTage`) ist. Wenn eine Erzeugung erforderlich ist, erzeugt es aus den Daten letzten 35 Tage der Loggingdatenbank PV_Daten.sqlite ein Lastprofil, und speichert es in CONFIG/Prog_Steuerung.sqlite. Das Lastprofil enthält den Durchschnittsverbrauch für jede Stunde jedes Wochentages. Ist in der Loggingdatenbank keine vollständige Woche (7 Tage) vorhanden, werden die fehlenden Werte mit 300 Watt aufgefüllt.
+  - Parameter für die Nutzung des Tools `DynamicPriceCheck.py` werden in der CONFIG/dynprice_priv.ini gesetzt.
