@@ -1,3 +1,3 @@
-## TAB--> Settings (Stand: 26.09.2024)
+## TAB--> Settings (Stand: 21.11.2024)
 
-![grafik](https://github.com/user-attachments/assets/60376814-f1f9-4255-9a6a-fb418920b24f)
+![9_Hilfe](https://github.com/user-attachments/assets/cd5f9eb5-7faa-4496-bf6b-0130214ae0f4)
