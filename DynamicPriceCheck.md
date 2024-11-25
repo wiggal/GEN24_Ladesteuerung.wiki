@@ -1,5 +1,6 @@
 # Dynamischen Strompreis zum Laden des Akkus, bzw. Entladestopps verwenden.
 
+Stand 25.11.2024
 - Durch einen negativen Eintrag in die Spalte `Feste Entladegrenze(KW)` in der Tabelle `ENTLadeStrg` wird eine Zwangsladung für diese Stunde mit der eingetragenen Leistung in Kilowatt veranlasst. Der Eintrag kann auch manuell erfolgen. Der Parameter [Entladung] -> Batterieentlandung_steuern = 1 muss in der CONFIG/charge_priv.ini gesetzt sein.  
 Die Zwangslandung wird dann durch http_SymoGen24Controller2.py auf den GEN24 geschrieben, wobei der Parameter schreiben erforderlich ist, bzw. in den Settings die Option `Ent- und Zwangsladesteuerung` gesetzt sein muss.
 
