@@ -1,2 +1,3 @@
+# Erläuterung der Konfigurationen im Verzeichnis CONFIG:
 Hier soll eine Beschreibung aller Konfigurationsmöglichkeiten entstehen....
 
