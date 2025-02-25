@@ -7,7 +7,7 @@
   - [EntladeSteuerung](https://github.com/wiggal/GEN24_Ladesteuerung/wiki/EntladeSteuerung)
   - [config](https://github.com/wiggal/GEN24_Ladesteuerung/wiki/config)
   - [Settings](https://github.com/wiggal/GEN24_Ladesteuerung/wiki/Settings)
-
+- ### [DynamicPriceCheck](https://github.com/wiggal/GEN24_Ladesteuerung/wiki/DynamicPriceCheck)
 
 
 
