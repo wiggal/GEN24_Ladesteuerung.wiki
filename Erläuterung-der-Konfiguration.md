@@ -65,7 +65,7 @@ Hier kann die Anzahl der Strings für bestimmte Wetterdienste auf zwei erhöht w
 Wenn ein zweites Feld mit anderer Ausrichtung vorhanden ist, hier Anzahl=2 eintragen und die Werte unter [forecast.solar2] und/oder [solcast.com2] eintragen.  
 
 **`[forecast.solar] bzw. [forecast.solar2]`  
-Hier die Werte eintragen, wenn die Prognose mit Solarprognose_WeatherData.py von http://www.solarprognose.de geholt werden soll.**  
+Hier die Werte eintragen, wenn die Prognose mit Solarprognose_WeatherData.py von www.solarprognose.de geholt werden soll.**  
 
 
 
