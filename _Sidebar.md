@@ -4,6 +4,9 @@
 
 - ### Hilfen zu den Tabellenblättern:
   - [LadeSteuerung](https://github.com/wiggal/GEN24_Ladesteuerung/wiki/Hilfe:-LadeSteuerung)
+  - [EntladeSteuerung](https://github.com/wiggal/GEN24_Ladesteuerung/wiki/EntladeSteuerung)
+  - [config](https://github.com/wiggal/GEN24_Ladesteuerung/wiki/config)
+  - [Settings](https://github.com/wiggal/GEN24_Ladesteuerung/wiki/Settings)
 
 
 
