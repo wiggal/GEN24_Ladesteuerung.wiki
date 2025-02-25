@@ -1,4 +1,4 @@
-# Erläuterung der Konfigurationen der GEN24_Ladesteuerung:
+# Erläuterung der Konfiguration zu GEN24_Ladesteuerung:
 (Ist im Aufbau)
 ## Allgemein:
 Im Verzeichnis CONFIG werden alle nötigen config.ini mit `git` (siehe Installationsbeschreibung) ausgeliefert.  
