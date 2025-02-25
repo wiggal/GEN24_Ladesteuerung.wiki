@@ -9,6 +9,8 @@
   - [Settings](https://github.com/wiggal/GEN24_Ladesteuerung/wiki/Settings)
 - ### [DynamicPriceCheck](https://github.com/wiggal/GEN24_Ladesteuerung/wiki/DynamicPriceCheck)
 
+- ### [Tipps und Tricks](https://github.com/wiggal/GEN24_Ladesteuerung/wiki/Tipps-und-Tricks)
+
 
 
 
