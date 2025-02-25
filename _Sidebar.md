@@ -10,7 +10,7 @@
 - ### [DynamicPriceCheck](https://github.com/wiggal/GEN24_Ladesteuerung/wiki/DynamicPriceCheck)
 
 - ### [Erläuterung der Konfiguration](https://github.com/wiggal/GEN24_Ladesteuerung/wiki/Erl%C3%A4uterung-der-Konfiguration)
-  - [Einstellungen in default_priv.ini](https://github.com/wiggal/GEN24_Ladesteuerung/wiki/Einstellungen-in-default_priv.ini)
+  - [default_priv.ini](https://github.com/wiggal/GEN24_Ladesteuerung/wiki/default_priv.ini)
   - [weather_priv.ini](https://github.com/wiggal/GEN24_Ladesteuerung/wiki/weather_priv.ini)
 
 - ### [Tipps und Tricks](https://github.com/wiggal/GEN24_Ladesteuerung/wiki/Tipps-und-Tricks)
