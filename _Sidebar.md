@@ -3,7 +3,7 @@
 - ### [Installation GEN24_Ladesteuerung](https://github.com/wiggal/GEN24_Ladesteuerung/wiki/Installation-GEN24_Ladesteuerung-auf-einem-RaspberryPi)
 
 - ### Hilfen zu den Tabellenblättern:
-  - [LadeSteuerung](https://github.com/wiggal/GEN24_Ladesteuerung/wiki/Hilfe:-LadeSteuerung)
+  - [LadeSteuerung](https://github.com/wiggal/GEN24_Ladesteuerung/wiki/LadeSteuerung)
   - [EntladeSteuerung](https://github.com/wiggal/GEN24_Ladesteuerung/wiki/EntladeSteuerung)
   - [config](https://github.com/wiggal/GEN24_Ladesteuerung/wiki/config)
   - [Settings](https://github.com/wiggal/GEN24_Ladesteuerung/wiki/Settings)
