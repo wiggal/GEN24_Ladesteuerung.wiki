@@ -24,7 +24,7 @@ Hier die Werte eintragen, wenn die Prognose mit Solarprognose_WeatherData.py von
 Hier kann die Datei, in die die Prognosewerte gespeichert werden, verändert werden, z.B. um sie mit anderen Prognosen zu vergleichen. Das Programm arbeitet immer mit weatherData.json.  
 
 `api_key = kein`  
-Wenn api_key nicht 'kein' ist, wird er für die Prognoseabfrage verwendet.  
+Wenn api_key nicht 'kein' ist, wird er für die Prognoseabfrage verwendetEinstellungen zur Lade-, Entladesteuerung usw. in charge_priv.ini:.  
 
 `api_pers_plus = nein`  
 Wenn ein api_pers_plus vorhanden ist (api_pers_plus = ja) können zwei Ausrichtungen in einer Abfrage behandelt werden.
@@ -76,9 +76,6 @@ Falls die Anlagengröße in kWp nicht mit der Größe in solcast.com übereinsti
 `no_history = 0`  
 Wenn no_history = 1 dann werden von solcast.com keine historischen Daten geholt, sondern aus der Datei weatherData.json, dadurch hat man bei einer Ausrichtung 10 und bei zwei Ausrichtungen 5 Abfragen.
 
-
-
-**will be continued ...............**
 
 
 
