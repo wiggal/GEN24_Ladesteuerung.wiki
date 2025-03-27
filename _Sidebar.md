@@ -12,6 +12,7 @@
 - ### [Erläuterung der Konfiguration](https://github.com/wiggal/GEN24_Ladesteuerung/wiki/Erl%C3%A4uterung-der-Konfiguration)
   - [default_priv.ini](https://github.com/wiggal/GEN24_Ladesteuerung/wiki/default_priv.ini)
   - [weather_priv.ini](https://github.com/wiggal/GEN24_Ladesteuerung/wiki/weather_priv.ini)
+  - [charge_priv.ini](https://github.com/wiggal/GEN24_Ladesteuerung/wiki/charge_priv.ini)
 
 - ### [Tipps und Tricks](https://github.com/wiggal/GEN24_Ladesteuerung/wiki/Tipps-und-Tricks)
 
