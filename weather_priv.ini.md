@@ -60,7 +60,21 @@ Karte mit Stationen: https://wettwarn.de/mosmix/mosmix.html
 `KW_Faktor = 1.00` 
 Falls die Anlagengröße in kWp nicht mit der Größe in Solarprognose übereinstimmt (z.B. Erweiterung)
 
+**`[solcast.com] bzw. [solcast.com2]`  
+Hier die Werte eintragen, wenn die Prognose mit Solcast_WeatherData.py von https://api.solcast.com.au geholt werden soll.**  
 
+`weatherfile = weatherData.json` wie forecast.solar.  
+`api_key = xxxx`  Daten aus Account.  
+`resource_id = xxxx-xxxx-xxxx-xxxx`  Daten aus Account.  
+`dataAgeMaxInMinutes = 1000` wie forecast.solar.  
+
+`Zeitzone = +1`  
+Zeitversatz zu UTC, hier für Zeitzone Europe/Berlin UTC +1, Sommerzeit = +1 erfolgt nun automatisch.  
+`KW_Faktor = 1.00`  
+Falls die Anlagengröße in kWp nicht mit der Größe in solcast.com übereinstimmt (z.B. Erweiterung)  
+
+`no_history = 0`  
+Wenn no_history = 1 dann werden von solcast.com keine historischen Daten geholt, sondern aus der Datei weatherData.json, dadurch hat man bei einer Ausrichtung 10 und bei zwei Ausrichtungen 5 Abfragen.
 
 
 
