@@ -3,10 +3,10 @@
 Hier folgen einige grundlegende Einstellungen.**  
 `MaximalPrognosebegrenzung = 0`  
 Hier kann die Vorhersage auf lokale Gegebenheiten begrenzt werden, etwa eine Abschattung im Westen nach 15:00 Uhr.
-Entweder mit dem höchsten Wert aus den letzten MaxProGrenz_Dayback, evtl. multipliziert mit dem Faktor MaxProGrenz_Faktor, oder mit einem durch scikit-learn, einem Machine Learning Programm in Python.  
+Entweder mit dem höchsten Wert aus dem letzten MaxProGrenz_Dayback, evtl. multipliziert mit dem Faktor MaxProGrenz_Faktor, oder mit einem durch scikit-learn, einem Machine Learning Programm in Python.  
 ; 0 = aus  
 ; 1 = ein: damit wird die Prognose auf den höchsten Wert je Stunde der Produktion der letzten MaxProGrenz_Dayback Tage begrenzt  
-; 2 = ein: keinsten Wert aus Vorhersage oder Prognoseoptimierung mit scikit-learn (Machine Learning in Python), erforderliche Pakete installiern mit: pip install pandas numpy scikit-learn  
+; 2 = ein: kleinsten Wert aus Vorhersage oder Prognoseoptimierung mit scikit-learn (Machine Learning in Python), erforderliche Pakete installieren mit: pip install pandas numpy scikit-learn  
 `MaxProGrenz_Faktor = 1`  
 Hier wird der Faktor festgelegt, mit dem der ermittelte maximale Prognosewert multipliziert wird.  
 `MaxProGrenz_Dayback = 35`  
@@ -19,6 +19,48 @@ Wenn ein zweites Feld mit anderer Ausrichtung vorhanden ist, hier Anzahl=2 eintr
 
 **`[forecast.solar] bzw. [forecast.solar2]`  
 Hier die Werte eintragen, wenn die Prognose mit Solarprognose_WeatherData.py von www.solarprognose.de geholt werden soll.**  
+
+`weatherfile = weatherData.json`  
+Hier kann die Datei, in die die Prognosewerte gespeichert werden, verändert werden, z.B. um sie mit anderen Prognosen zu vergleichen. Das Programm arbeitet immer mit weatherData.json.  
+
+`api_key = kein`  
+Wenn api_key nicht 'kein' ist, wird er für die Prognoseabfrage verwendet.  
+
+`api_pers_plus = nein`  
+Wenn ein api_pers_plus vorhanden ist (api_pers_plus = ja) können zwei Ausrichtungen in einer Abfrage behandelt werden.
+
+`lat = 44.444` Breitengrad  
+`lon = 11.111` Längengrad  
+`dec = 30` Winkel des Daches  
+`az = 0` Himmelsrichtung (-180=Nord, -90=Osten, 0=Süd, 90=West, 180=Nord)  
+`kwp = 11.4` kWp der PV-Anlage  
+`dataAgeMaxInMinutes = 100` Mindestabstand in Minuten, innerhalb dem keine neuen Werte angefordert werden.  
+
+**`[solarprognose]`  
+Hier die Werte eintragen, wenn die Prognose mit Solarprognose_WeatherData.py von http://www.solarprognose.de geholt werden soll**  
+Bei solarprognose.de ist ein Account erforderlich.  
+
+`weatherfile = weatherData.json` wie forecast.solar.  
+`accesstoken = xxxxxx` accesstoken des Accounts
+
+`item = inverter` Daten aus Account.  
+`id = 1111`  Daten aus Account.  
+`type = hourly`  Daten aus Account.  
+
+`Zeitversatz = 0`  
+Der Zeitversatz verschiebt die Prognose um X Stunden nach vor (-) oder nach hinten, eventuelle Zeitverschiebung.  
+
+`dataAgeMaxInMinutes = 1000` wie forecast.solar  
+`WaitSec = 21` Sekunden des sleep = Daten aus Account. 
+
+`algorithm = own-v1`  
+Mögliche Werte mosmix|own-v1|clearsky, für mosmix muss dem Standort eine Mosmix Station zugeordnet sein.  
+Karte mit Stationen: https://wettwarn.de/mosmix/mosmix.html  
+
+`KW_Faktor = 1.00` 
+Falls die Anlagengröße in kWp nicht mit der Größe in Solarprognose übereinstimmt (z.B. Erweiterung)
+
+
 
 
 
