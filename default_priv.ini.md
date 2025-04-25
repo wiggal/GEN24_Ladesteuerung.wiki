@@ -32,10 +32,3 @@ Push_Message_EIN (1=EIN/0=AUS)
 `Push_Message_Url = https://ntfy.sh/XXXXXXXXX`  
 Hier muss die Adresse des über die App erstellten Themennamen eingetragen werden.  
 
-**`[Logging]`  
-Hier wird Logging der PV- und Verbrauchsdaten für eine grafische Darstellung und zur Steuerung eingestellt.**  
-`Logging_ein = 1`  
-Durch Logging_ein werden die Werte in eine SQLite Datei zur Auswertung geschrieben (1=ein, 0=aus).  
-`Logging_file = PV_Daten.sqlite`  
-Hier wird die DB-Datei für das Logging definiert.  
- 
