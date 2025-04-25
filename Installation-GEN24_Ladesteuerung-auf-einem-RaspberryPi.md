@@ -28,12 +28,7 @@ SCHREIBEN → alles löschen → JA
 ```
 sudo apt install python3
 sudo apt install python3-pip
-sudo pip install pytz
 sudo pip install requests
-sudo pip install ping3
-sudo pip install numpy
-sudo pip install pandas
-sudo pip install scikit-learn
 ``` 
 ## Skripte GEN24_Ladesteuerung installieren  
 Am besten die Scripte mit `git` holen, dann könen sie einfach upgedatet werden, ohne geänderte Dateien zu überschreiben.  
