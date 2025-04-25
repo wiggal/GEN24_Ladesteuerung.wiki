@@ -6,7 +6,6 @@ Hier kann die Vorhersage auf lokale Gegebenheiten begrenzt werden, etwa eine Abs
 Entweder mit dem höchsten Wert aus dem letzten MaxProGrenz_Dayback, evtl. multipliziert mit dem Faktor MaxProGrenz_Faktor, oder mit einem durch scikit-learn, einem Machine Learning Programm in Python.  
 ; 0 = aus  
 ; 1 = ein: damit wird die Prognose auf den höchsten Wert je Stunde der Produktion der letzten MaxProGrenz_Dayback Tage begrenzt  
-; 2 = ein: kleinsten Wert aus Vorhersage oder Prognoseoptimierung mit scikit-learn (Machine Learning in Python), erforderliche Pakete installieren mit: pip install pandas numpy scikit-learn  
 `MaxProGrenz_Faktor = 1`  
 Hier wird der Faktor festgelegt, mit dem der ermittelte maximale Prognosewert multipliziert wird.  
 `MaxProGrenz_Dayback = 35`  
