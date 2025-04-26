@@ -25,16 +25,16 @@ Hier kann die Datei, in die die Prognosewerte gespeichert werden, verändert wer
 `api_key = kein`  
 Wenn api_key nicht 'kein' ist, wird er für die Prognoseabfrage verwendetEinstellungen zur Lade-, Entladesteuerung usw. in charge_priv.ini:.  
 
-; wenn ein API key vorhanden ist, koennen die Forecasts mit aktuellen Ertragswerten des Tages (aus der DB) verbessert werden.
-; 'ja' nutzt diese Funktion der API, 'nein' nicht.
-; Siehe https://doc.forecast.solar/actual
-forecastactual = nein 
+; wenn ein API key vorhanden ist, koennen die Forecasts mit aktuellen Ertragswerten des Tages (aus der DB) verbessert werden.  
+; 'ja' nutzt diese Funktion der API, 'nein' nicht.  
+; Siehe https://doc.forecast.solar/actual  
+`forecastactual = nein `
 
-; wenn "damping" eingesetzt werden soll, hier die entsprechenden Werte einstellen. '0,0' ist Standardwert (kein Damping)
-; 0,0 bedeutet kein Damping, 0.25,0.75 bedeutet etwas damping am Morgen, hohes Damping am nachmittag.
-; beide Werte müssen zwischen 0 und 1 sein
-; Siehe https://doc.forecast.solar/damping
-forecastdamping = 0,0
+; wenn "damping" eingesetzt werden soll, hier die entsprechenden Werte einstellen. '0,0' ist Standardwert (kein Damping)  
+; 0,0 bedeutet kein Damping, 0.25,0.75 bedeutet etwas damping am Morgen, hohes Damping am nachmittag.  
+; beide Werte müssen zwischen 0 und 1 sein  
+; Siehe https://doc.forecast.solar/damping  
+`forecastdamping = 0,0`
 
 `api_pers_plus = nein`  
 Wenn ein api_pers_plus vorhanden ist (api_pers_plus = ja) können zwei Ausrichtungen in einer Abfrage behandelt werden.
