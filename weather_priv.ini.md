@@ -18,12 +18,13 @@ Wenn ein zweites Feld mit anderer Ausrichtung vorhanden ist, hier Anzahl=2 eintr
 
 **`[forecast.solar] bzw. [forecast.solar2]`  
 Hier die Werte eintragen, wenn die Prognose mit Solarprognose_WeatherData.py von www.solarprognose.de geholt werden soll.**  
+Daten werden für api.forecast.solar und zukünftig auch für api.akkudoktor.net verwendet!!
 
 `weatherfile = weatherData.json`  
 Hier kann die Datei, in die die Prognosewerte gespeichert werden, verändert werden, z.B. um sie mit anderen Prognosen zu vergleichen. Das Programm arbeitet immer mit weatherData.json.  
 
 `api_key = kein`  
-Wenn api_key nicht 'kein' ist, wird er für die Prognoseabfrage verwendetEinstellungen zur Lade-, Entladesteuerung usw. in charge_priv.ini:.  
+Wenn api_key **nicht** 'kein' ist, wird er für die Prognoseabfrage verwendet
 
 ; wenn ein API key vorhanden ist, koennen die Forecasts mit aktuellen Ertragswerten des Tages (aus der DB) verbessert werden.  
 ; 'ja' nutzt diese Funktion der API, 'nein' nicht.  
@@ -39,11 +40,23 @@ Wenn api_key nicht 'kein' ist, wird er für die Prognoseabfrage verwendetEinstel
 `api_pers_plus = nein`  
 Wenn ein api_pers_plus vorhanden ist (api_pers_plus = ja) können zwei Ausrichtungen in einer Abfrage behandelt werden.
 
+; lat und lon sind die Positionsdaten der Anlage bzw. des Strings. Nutze https://www.suncalc.org/ oder andere Tools zur Identifikation  
 `lat = 44.444` Breitengrad  
 `lon = 11.111` Längengrad  
-`dec = 30` Winkel des Daches  
+
+; horizon gibt mögliche Verschattungen pro String an:  
+; die 12 Zahlen werden in Grad angegeben und repräsentieren im Uhrzeigersinn in 30 Grad Schritten, beginnen bei Nord, den Horizont  
+; siehe https://doc.forecast.solar/horizon  
+; wenn zum Beipiel im Südwesten ein großer Baum Schatten wirft:  
+; 0,0,0,0,0,0,0,20,45,20,0,0  
+`horizon = 0,0,0,0,0,0,0,0,0,0,0,0'`  
+
+`dec = 30` Winkel der Module (0=waagerecht, 90=senkrecht)  
 `az = 0` Himmelsrichtung (-180=Nord, -90=Osten, 0=Süd, 90=West, 180=Nord)  
 `kwp = 11.4` kWp der PV-Anlage  
+
+; Wert in Minuten, bis bisherige Daten ihre Gültigkeit verlieren und neue von der API abgerufen werden sollen  
+; aktuell gueltige Werte fuer die Anzahl an API Aufrufen pro 60 Minuten findet man unter https://doc.forecast.solar/account_models  
 `dataAgeMaxInMinutes = 100` Mindestabstand in Minuten, innerhalb dem keine neuen Werte angefordert werden.  
 
 **`[solarprognose]`  
