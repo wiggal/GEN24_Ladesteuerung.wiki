@@ -8,7 +8,7 @@
   - [config](https://github.com/wiggal/GEN24_Ladesteuerung/wiki/config)
   - [Settings](https://github.com/wiggal/GEN24_Ladesteuerung/wiki/Settings)
 
-- ### [http_SymoGen24Controller2.py](https://github.com/wiggal/GEN24_Ladesteuerung/wiki/DynamicPriceCheck)
+- ### [http_SymoGen24Controller2.py](https://github.com/wiggal/GEN24_Ladesteuerung/wiki/http_SymoGen24Controller2.py)
 - ### [DynamicPriceCheck](https://github.com/wiggal/GEN24_Ladesteuerung/wiki/DynamicPriceCheck)
 
 - ### Erläuterung der Konfiguration
