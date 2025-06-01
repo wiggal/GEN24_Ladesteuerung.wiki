@@ -1,5 +1,5 @@
 (**ACHTUNG:** Die Beschreibung kann in Einzelpunkten abweichend sein.)  
-Überarbeitet am 17.11.2024 wegen Wegfall Modbusversion
+Stand 01.06.2025
 # :floppy_disk: Installation GEN24_Ladesteuerung auf einem RaspberryPi
 
 ## Von folgenden Voraussetzungen wird ausgegangen:  
@@ -69,9 +69,10 @@ http_SymoGen24Controller2.py immer eine Minute nach vollen zehn Minuten ausführ
 ```
 **ACHTUNG:** nur den Wetterdienst eintragen, den ihr verwenden wollt, bzw. die als Backup dienen nur einmal am Tag.
 ```
-33 5,8,10,12,14 * * * /DIR/start_PythonScript.sh WeatherDataProvider2.py
-8 5,7,9,11,13,15 * * * /DIR/start_PythonScript.sh Solarprognose_WeatherData.py
-0 6,8,11,13,15 * * * /DIR/start_PythonScript.sh Solcast_WeatherData.py
+33 5,8,10,12,14 * * * /DIR/start_PythonScript.sh FORECAST/Forecast_solar__WeatherData.py
+8 5,7,9,11,13,15 * * * /DIR/start_PythonScript.sh FORECAST/Solarprognose_WeatherData.py
+0 6,8,11,13,15 * * * /DIR/start_PythonScript.sh FORECAST/Solcast_WeatherData.py
+0 5,7,9,11,13,15,17,19 * * * /DIR/start_PythonScript.sh FORECAST/Akkudoktor__WeatherData.py
 ```
 **Crontab.log jeden Montag abräumen**
 ```
@@ -82,18 +83,17 @@ http_SymoGen24Controller2.py immer eine Minute nach vollen zehn Minuten ausführ
 „crontab: installing new crontab“
 
 ## Webserver Installation:  
-Nicht zwingend erforderlich, die prognosebasierte Ladesteuerung funktioniert auch ohne WebUI (Webserver)  
   
 **PHP installieren:**
 ```
 sudo apt update && sudo apt upgrade
 sudo apt install php php-sqlite3
 ```
-Wenn PHP installiert ist, kann durch die Variable `Einfacher_PHP_Webserver = 1` in der CONFIG/default_priv.ini beim ersten Start von  `start_PythonScript.sh` automatisch der einfache PHP-Webserver gestartet werden. Die Webseite ist dann auf Port:2424 erreichbar (z.B.: raspberrypi:2424). **Ab Version 0.21**
+Wenn PHP installiert ist, wird durch die Variable `Einfacher_PHP_Webserver = 1` (Standard) in der CONFIG/default_priv.ini beim ersten Start von  `start_PythonScript.sh` automatisch der einfache PHP-Webserver gestartet werden. Die Webseite ist dann auf Port:2424 erreichbar (z.B.: raspberrypi:2424).
 
 
-**_Alternativ kann auch der Webserver Apache installiert werden:_**
-
+**_Alternativ kann auch der Webserver Apache installiert werden:_**  
+(dann `Einfacher_PHP_Webserver = 0` setzen)  
 **Apache installieren und konfigurieren:**
 ```
 sudo apt update && sudo apt upgrade
@@ -116,7 +116,7 @@ Apache neu starten
 4_tab_config_ini.php       ==>> Anzeigen und Editieren der CONFIG/XY_priv.ini's  
 5_tab_Crontab_log.php      ==>> Anzeigen der Logdatei Crontab.log  
 6_tab_GEN24.php            ==>> lokaler Aufruf des GEN24  
-7_tab_Diagram.php          ==>> Diagramme über Produktion und Verbrauch  
+7_tab_Diagram.php          ==>> Diagramme der Strompreise (nur wenn DynamicPriceCheck.py läuft)  
 8_tab_Diagram.php          ==>> Diagramm Quelle und Ziel der Energie  
 9_tab_settigs.php          ==>> Settings, ändern der Startparameter der Ladesteuerung  
 
