@@ -1,4 +1,5 @@
-\# TAB--\> EntladeSteuerung (Stand: 21.10.2024)
+# TAB--> EntladeSteuerung
+_(Stand: 21.10.2024)_
 
 Unter "Feste Entladegrenze " kann die maximale Entladeleistung in  
 Prozent der **WR-Entladeleistung** fest eingestellt werden.
