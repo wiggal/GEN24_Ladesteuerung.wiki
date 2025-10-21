@@ -7,6 +7,8 @@
 
 ## Schnittstellenbeschreibungen:  
 * Informationen vom Wechselrichter lesen.  
+  Die Daten werden zur Berechnung der Ladesteuerung und fürs Logging verwendet.  
+
   1.)    
   get_API() in FUNCTIONS/GEN24_API.py liefert zu folgenden Indizes und Werte als Dictionary:  
   Eine Anbindung eines anderen Wechselrichters müsste dann als get_API() in FUNCTIONS/{WR-name)_API.py, dieselben Indizes liefern:  
