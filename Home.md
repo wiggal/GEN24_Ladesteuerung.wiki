@@ -34,11 +34,11 @@
   get_http_data() in FUNCTIONS/GEN24_API.py liefert zu folgenden Indizes und Werte als Dictionary:  
   Eine Anbindung eines anderen Wechselrichters müsste dann als get_http_data() in FUNCTIONS/{WR-name)_httprequest.py, dieselben Indizes liefern:  
   ```
-  Active = True  
-  Power = 4500  
-  ScheduleType = CHARGE_MAX  
-  HYB_EM_POWER = -50  
-  HYB_EM_MODE = 0  
+  Active = True                      # Bat­te­rie­ma­nage­ment => Zeit­ab­hän­gi­ge Steue­rung => Status/Active
+  Power = 4500                       # Bat­te­rie­ma­nage­ment => Zeit­ab­hän­gi­ge Steue­rung => Leistung
+  ScheduleType = CHARGE_MAX          # Bat­te­rie­ma­nage­ment => Zeit­ab­hän­gi­ge Steue­rung => Art
+  HYB_EM_POWER = -50                 # Ei­gen­ver­brauchs-Op­ti­mie­rung => Zielwert am Einspeisepunkt in Watt => + Bezug , - Einspeisung
+  HYB_EM_MODE = 0                    # Ei­gen­ver­brauchs-Op­ti­mie­rung => Mode => 0 Automatisch , 1 Manuell
   HYB_BACKUP_RESERVED = 5  
   BAT_M0_SOC_MIN = 5   
   ```
