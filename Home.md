@@ -1,9 +1,9 @@
-## Wiki zu GEN24_Ladesteuerung (veraltet)
-Die Wikidateien wurden nach Github-Pages verschoben, und werden dort weitergepflegt!
+## Dokumentation für Benutzer der Ladesteuerung:
 
-[Aktuelle Dokumentation](https://wiggal.github.io/GEN24_Ladesteuerung/)
+[Aktuelle Benutzerdokumentation](https://wiggal.github.io/GEN24_Ladesteuerung/)
 
 ***
+## Technische Dokumentation zur Ladesteuerung
 
 
 
