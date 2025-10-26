@@ -3,7 +3,7 @@
 [Aktuelle Benutzerdokumentation](https://wiggal.github.io/GEN24_Ladesteuerung/)
 
 ***
-## Technische Dokumentation zur Ladesteuerung
+## Technische Dokumentation zur Ladesteuerung (ab Version 0.40.0)
 
 ## Schnittstellenbeschreibungen:  
 * Informationen vom Wechselrichter lesen.  
@@ -33,8 +33,8 @@
   ````
   
   2.)  
-  get_http_data() in FUNCTIONS/GEN24_API.py liefert zu folgenden Indizes und Werte als Dictionary:  
-  Eine Anbindung eines anderen Wechselrichters müsste dann als get_http_data() in FUNCTIONS/{WR-name)_httprequest.py, dieselben Indizes liefern:  
+  get_http_data() in FUNCTIONS/GEN24_interface.py liefert zu folgenden Indizes und Werte als Dictionary:  
+  Eine Anbindung eines anderen Wechselrichters müsste dann als get_http_data() in FUNCTIONS/{WR-name)_interface.py, dieselben Indizes liefern:  
   ```
   Active[0] = True                      # Bat­te­rie­ma­nage­ment => Zeit­ab­hän­gi­ge Steue­rung => Status/Active
   Power[0] = 4500                       # Bat­te­rie­ma­nage­ment => Zeit­ab­hän­gi­ge Steue­rung => Leistung
