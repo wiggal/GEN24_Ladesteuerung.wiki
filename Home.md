@@ -6,7 +6,7 @@
 ## Technische Dokumentation zur Ladesteuerung (ab Version 0.40.0)
 
 ## Schnittstellenbeschreibungen:  
-* Informationen vom Wechselrichter lesen.  
+### Informationen vom Wechselrichter lesen.  
   Die Daten werden zur Berechnung der Ladesteuerung und fürs Logging verwendet.  
 
   1.)    
@@ -45,6 +45,36 @@
   HYB_BACKUP_RESERVED = 5            # La­de­zu­stand Ein­stel­lun­gen => Reservekapazität 
   BAT_M0_SOC_MIN = 5                 # La­de­zu­stand Ein­stel­lun­gen => Minimaler Ladezustand
   ```
-  
- 
+###  Werte am Wechselrichter setzen/schreiben: 
+   update_inverter_settings() in FUNCTIONS/GEN24_interface.py schreibt auf den Wechselrichter, und erwartet folgende Werte:  
+`  update_inverter_settings(self,mode,WR_schreiben=None,aktuellerLadewert=None,Neu_BatteryMaxDischarge=None,BatteryMaxDischarge=None,    EntladeEintragloeschen=None,Options=None,Batterieentlandung_steuern=None,EntladeEintragDa=None,Ladetype=None,print_level=None, DEBUG_Ausgabe="", Schreib_Ausgabe="", Push_Schreib_Ausgabe="", **kwargs):`
+
+Hier die Aufrufe aus dem Controllerscript (EnergyController.py):
+
+Lade- und Entladebegrenzungen entfernen:  
+`inverter_interface.update_inverter_settings(mode="remove_timeofuse")`
+
+Lade- und Entladebegrenzungen setzen:  
+`inverter_interface.update_inverter_settings(`
+                                    `mode="timeofuse",`
+                                    `WR_schreiben = WR_schreiben,`
+                                    `aktuellerLadewert = aktuellerLadewert,`
+                                    `Neu_BatteryMaxDischarge = Neu_BatteryMaxDischarge,`
+                                    `BatteryMaxDischarge = BatteryMaxDischarge,`
+                                    `EntladeEintragloeschen = EntladeEintragloeschen,`
+                                    `Options = Options,`
+                                    `Batterieentlandung_steuern = Batterieentlandung_steuern,`
+                                    `EntladeEintragDa = EntladeEintragDa,`
+                                    `Ladetype = Ladetype,`
+                                    `print_level = print_level,`
+                                    `DEBUG_Ausgabe = DEBUG_Ausgabe`
+                                `)`
+
+Eigenverbrauchs-Optimierung setzen:  
+`inverter_interface.update_inverter_settings(mode="eigenverbrauchsoptimierung", Eigen_Opt_Std_neu = Eigen_Opt_Std_neu, HYB_EM_MODE=HYB_EM_MODE )`
+
+Notstromreserve setzen:  
+`inverter_interface.update_inverter_settings(mode="BACKUP_RESERVE", Neu_HYB_BACKUP_RESERVED=str(Neu_HYB_BACKUP_RESERVED))`
+
+Eine Anbindung eines anderen Wechselrichters müsste dann mit der Methode update_inverter_settings() in FUNCTIONS/{WR-name)_interface.py, diese Werte Verarbeiten, und entsprechen auf den Wechselrichter schreiben.
 
