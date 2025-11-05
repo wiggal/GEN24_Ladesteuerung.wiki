@@ -4,6 +4,7 @@
 
 ***
 ## Technische Dokumentation zur Ladesteuerung (ab Version 0.40.0)
+**Mit dem PR [v0.40.0](https://github.com/wiggal/GEN24_Ladesteuerung/pull/253)  müsste es nun schon funktionieren, einen andere InverterTyp anzubinden**
 
 Definition des Wechselrichtertyps in CONFIG/default.ini bzw. CONFIG/default_priv.ini.  
 `InverterTyp = gen24`
